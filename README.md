@@ -38,7 +38,7 @@ The movement examples start stopped and require an explicit serial command at 96
 - `moveRight()` (pivot)
 - `stopMotors()` (all inputs LOW; coast/brake behavior depends on driver)
 
-Development version 0.2.0; board compatibility and hardware behavior have not yet been validated.
+Development version 0.1.0; board compatibility and hardware behavior have not yet been validated.
 
 ## Migration from TinyMotor
 
