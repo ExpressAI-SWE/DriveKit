@@ -1,0 +1,27 @@
+# Local Git metadata backups
+/.git-sha1-backup/
+/.git-backup/
+
+# Local editor configuration and caches
+/.vscode/
+/.idea/
+/.cache/
+/.pio/
+/compile_commands.json
+
+# Build outputs
+/build/
+/out/
+*.o
+*.obj
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.exe
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
